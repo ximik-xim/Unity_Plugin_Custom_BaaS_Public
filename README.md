@@ -27,3 +27,21 @@
 Пока есть поддержка SDK
 - Firebase (SDK нужно ставить отдельно https://developers.google.com/unity/archive?hl=ru#firebase) 
 - Parse Server (SDK уже встроен в плагин, если захотите обновить, учтите, что выше чем версию 3.0.2 Unity не поддерживает, т.к. версия Net не совместима. https://github.com/parse-community/Parse-SDK-dotNET/releases/tag/3.0.2)
+
+---------------------------------------------------------------------------------------------------------
+
+Для работы нужны плагины
+
+Unity_Plugin-General_Public - https://github.com/ximik-xim/Unity_Plugin-TList_Public
+
+Unity_Plugin-TList_Public - https://github.com/ximik-xim/Unity_Plugin-General_Public
+
+Unity_Plugin_Storage_Key_Task_Public - https://github.com/ximik-xim/Unity_Plugin_Storage_Key_Task_Public
+
+Unity_Plugin_List_Task_Public - https://github.com/ximik-xim/Unity_Plugin_List_Task_Public
+
+Unity_Plugin_Save_Data_Public - https://github.com/ximik-xim/Unity_Plugin_Save_Data_Public
+
+Unity_Plugin_Task_Loader_UI_Public - https://github.com/ximik-xim/Unity_Plugin_Task_Loader_UI_Public
+
+UniTask - https://github.com/Cysharp/UniTask
